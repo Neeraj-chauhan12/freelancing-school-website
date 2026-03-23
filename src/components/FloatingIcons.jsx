@@ -5,7 +5,7 @@ const FloatingIcons = () => {
   return (
     <div className="fixed right-4 top-1/2 transform -translate-y-1/2 flex flex-col space-y-4">
       <motion.a
-        href="https://wa.me/1234567890"
+        href="https://wa.me/9917672322"
         target="_blank"
         rel="noopener noreferrer"
         whileHover={{ scale: 1.1 }}
@@ -16,7 +16,7 @@ const FloatingIcons = () => {
         </svg>
       </motion.a>
       <motion.a
-        href="tel:+1234567890"
+        href="tel:+91 9917672322"
         whileHover={{ scale: 1.1 }}
         className="bg-green-500 text-white p-3 rounded-full shadow-lg"
       >
